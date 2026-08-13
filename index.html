@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Envelope Invitation</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scene">
+      <p class="hint" id="hint">Click the envelope</p>
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the letter">
+        <div class="flap"></div>
+        <div class="letter">
+          <p>tara kape na mga kumag</p>
+        </div>
+      </div>
+
+      <div class="decision" id="decision" aria-live="polite">
+        <button class="choice-btn yes-btn" id="yesBtn" type="button">Yes</button>
+        <button class="choice-btn no-btn" id="noBtn" type="button">No</button>
+      </div>
+
+      <div class="final-message" id="finalMessage">See yah</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
